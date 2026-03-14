@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mini Censo - Perfil Demográfico</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f2f4f8;
+margin:0;
+padding:30px;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+text-align:center;
+}
+
+fieldset{
+margin-bottom:20px;
+padding:20px;
+border-radius:8px;
+border:1px solid #ddd;
+}
+
+label{
+display:block;
+margin:5px 0;
+}
+
+input[type=text]{
+width:100%;
+padding:10px;
+margin-top:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#2c7be5;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1a5fcc;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Mini Censo - Perfil Demográfico</h1>
+
+<form id="formCenso"
+action="https://docs.google.com/forms/d/e/1FAIpQLSfffJyJ2pOxGYZGNjk1cLWJlIawhMqZgeisjXvMJju5Ml5POA/formResponse"
+method="POST"
+target="hidden_iframe">
+
+<fieldset>
+
+<h2>Nome</h2>
+
+<input type="text" name="entry.1555865539" required>
+
+</fieldset>
+
+<fieldset>
+
+<h2>1. Sua faixa etária</h2>
+
+<label><input type="radio" name="entry.83691096" value="Até 14 anos"> Até 14 anos</label>
+<label><input type="radio" name="entry.83691096" value="15-17 anos"> 15-17 anos</label>
+<label><input type="radio" name="entry.83691096" value="18-24 anos"> 18-24 anos</label>
+<label><input type="radio" name="entry.83691096" value="25 anos ou mais"> 25 anos ou mais</label>
+
+</fieldset>
+
+<fieldset>
+
+<h2>2. Você se identifica como</h2>
+
+<label><input type="radio" name="entry.785369668" value="Feminino"> Feminino</label>
+<label><input type="radio" name="entry.785369668" value="Masculino"> Masculino</label>
+<label><input type="radio" name="entry.785369668" value="Prefiro não dizer"> Prefiro não dizer</label>
+
+</fieldset>
+
+<fieldset>
+
+<h2>3. Quantas pessoas moram na sua residência?</h2>
+
+<label><input type="radio" name="entry.525311446" value="1"> 1</label>
+<label><input type="radio" name="entry.525311446" value="2-3"> 2-3</label>
+<label><input type="radio" name="entry.525311446" value="4-5"> 4-5</label>
+<label><input type="radio" name="entry.525311446" value="6 ou mais"> 6 ou mais</label>
+
+</fieldset>
+
+<fieldset>
+
+<h2>4. Número de irmãos</h2>
+
+<label><input type="radio" name="entry.154401121" value="Nenhum"> Nenhum</label>
+<label><input type="radio" name="entry.154401121" value="1"> 1</label>
+<label><input type="radio" name="entry.154401121" value="2-3"> 2-3</label>
+<label><input type="radio" name="entry.154401121" value="4 ou mais"> 4 ou mais</label>
+
+</fieldset>
+
+<fieldset>
+
+<h2>5. Local de nascimento</h2>
+
+<label><input type="radio" name="entry.41959733" value="São Vicente"> São Vicente</label>
+<label><input type="radio" name="entry.41959733" value="Outra cidade da Baixada Santista"> Outra cidade da Baixada Santista</label>
+<label><input type="radio" name="entry.41959733" value="Outro município de SP"> Outro município de SP</label>
+<label><input type="radio" name="entry.41959733" value="Outro estado"> Outro estado</label>
+
+</fieldset>
+
+<fieldset>
+
+<h2>6. Situação atual de estudo/trabalho</h2>
+
+<label><input type="radio" name="entry.1068684533" value="Apenas estudo"> Apenas estudo</label>
+<label><input type="radio" name="entry.1068684533" value="Apenas trabalho"> Apenas trabalho</label>
+<label><input type="radio" name="entry.1068684533" value="Estudo e trabalho"> Estudo e trabalho</label>
+
+</fieldset>
+
+<fieldset>
+
+<h2>7. Principal meio de transporte até a escola</h2>
+
+<label><input type="radio" name="entry.243476905" value="A pé"> A pé</label>
+<label><input type="radio" name="entry.243476905" value="Ônibus"> Ônibus</label>
+<label><input type="radio" name="entry.243476905" value="Carro/moto"> Carro/moto</label>
+<label><input type="radio" name="entry.243476905" value="Bicicleta"> Bicicleta</label>
+
+</fieldset>
+
+<fieldset>
+
+<h2>8. Pretende cursar ensino superior?</h2>
+
+<label><input type="radio" name="entry.534314505" value="Sim"> Sim</label>
+<label><input type="radio" name="entry.534314505" value="Não"> Não</label>
+<label><input type="radio" name="entry.534314505" value="Ainda não sei"> Ainda não sei</label>
+
+</fieldset>
+
+<button type="submit">Enviar respostas</button>
+
+</form>
+
+<iframe name="hidden_iframe" style="display:none;"></iframe>
+
+</div>
+
+<script>
+
+const form = document.getElementById("formCenso");
+
+form.addEventListener("submit", function(){
+
+setTimeout(function(){
+
+window.location.href = "pagina-de-destino.html";
+
+}, 1200);
+
+});
+
+</script>
+
+</body>
+</html>
