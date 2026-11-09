@@ -7,91 +7,7 @@
 
 <title>Obrigado pela participação</title>
 
-<style>
-
-body{
-font-family: Arial, Helvetica, sans-serif;
-background: linear-gradient(135deg,#2c7be5,#00c9a7);
-margin:0;
-height:100vh;
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-color:white;
-overflow:hidden;
-}
-
-.container{
-background:rgba(0,0,0,0.4);
-padding:40px;
-border-radius:15px;
-max-width:500px;
-box-shadow:0 10px 25px rgba(0,0,0,0.3);
-animation:fade 1s ease;
-}
-
-@keyframes fade{
-from{opacity:0; transform:translateY(20px);}
-to{opacity:1; transform:translateY(0);}
-}
-
-.check{
-font-size:70px;
-color:#4cff88;
-margin-bottom:10px;
-animation:pulse 1.5s infinite;
-}
-
-@keyframes pulse{
-0%{transform:scale(1)}
-50%{transform:scale(1.15)}
-100%{transform:scale(1)}
-}
-
-h1{
-margin-top:0;
-}
-
-img{
-margin-top:20px;
-max-width:100%;
-border-radius:10px;
-box-shadow:0 5px 15px rgba(0,0,0,0.4);
-}
-
-button{
-margin-top:25px;
-padding:14px 25px;
-border:none;
-border-radius:8px;
-font-size:16px;
-background:#4cff88;
-color:#003b1f;
-cursor:pointer;
-font-weight:bold;
-}
-
-button:hover{
-background:#36e073;
-}
-
-.confetti{
-position:absolute;
-width:10px;
-height:10px;
-background:red;
-top:-10px;
-animation:fall linear forwards;
-}
-
-@keyframes fall{
-to{
-transform:translateY(100vh) rotate(720deg);
-}
-}
-
-</style>
+<link rel="stylesheet" href="pagina-de-destino.css">
 
 </head>
 
@@ -114,40 +30,7 @@ Sua resposta é muito importante para nossa pesquisa.
 
 </div>
 
-<script>
-
-function voltar(){
-window.location.href="index.html";
-}
-
-/* Confete */
-
-function criarConfete(){
-
-for(let i=0;i<40;i++){
-
-let confete=document.createElement("div");
-
-confete.classList.add("confetti");
-
-confete.style.left=Math.random()*100+"vw";
-
-confete.style.backgroundColor=
-["red","yellow","blue","green","orange","pink"][Math.floor(Math.random()*6)];
-
-confete.style.animationDuration=(Math.random()*3+2)+"s";
-
-document.body.appendChild(confete);
-
-setTimeout(()=>{confete.remove()},5000);
-
-}
-
-}
-
-criarConfete();
-
-</script>
+<script src="pagina-de-destino.js"></script>
 
 </body>
 </html>
